@@ -28,3 +28,13 @@ Video of the whole project in practice: https://www.youtube.com/watch?v=trNXbGE5
 <img width="660" height="444" alt="image" src="https://github.com/user-attachments/assets/2b86d2a9-ca03-4b53-a9b4-fb8b2d073c52" />
 
 *Steady-state tracking at 900 RPM with an external mechanical load applied around sample 500 — PWM automatically ramps from ~115 to ~145 to maintain target speed.*
+
+## Simulink Model
+
+<img width="944" height="437" alt="image" src="https://github.com/user-attachments/assets/015f6d62-4d5a-4a29-9a2e-2f6f366cf7ad" />
+
+First-order plant model G(s) = 6.7 / (0.1s + 1) estimated from an open-loop step test (PWM = 150), running with the same 20 Hz discrete PI controller (Kp = 0.08, Ki = 0.35, 0-255 clamping) and 0.25z / (z - 0.75) EMA filter in feedback
+
+<img width="871" height="548" alt="image" src="https://github.com/user-attachments/assets/2aeb413a-bb78-4eea-9c9c-9dd3cf66e321" />
+
+Simulated 0 -> 600 RPM step response. Settling time (~1.0-1.5 s) is close to the real motor, without the small ~8% startup overshoot caused by gearbox friction and sensor pulse delay on the actual rig.

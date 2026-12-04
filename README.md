@@ -25,6 +25,9 @@ Video of the whole project in practice: https://www.youtube.com/watch?v=trNXbGE5
 1. Upload the `.ino` file from `Firmware/` to the Arduino Uno.
 2. Install `pyserial` and `matplotlib` (`pip install pyserial matplotlib`).
 3. Set your COM port in `Dashboard/pid_dashboard.py` and run the script.
+
+## Results
+
 <img width="660" height="444" alt="image" src="https://github.com/user-attachments/assets/2b86d2a9-ca03-4b53-a9b4-fb8b2d073c52" />
 
 *Steady-state tracking at 900 RPM with an external mechanical load applied around sample 500 — PWM automatically ramps from ~115 to ~145 to maintain target speed.*

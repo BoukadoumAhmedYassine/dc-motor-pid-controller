@@ -22,6 +22,6 @@ Video of the whole project in practice: https://www.youtube.com/watch?v=trNXbGE5
 - A PI loop runs every 50 ms with integral clamping so it doesn't wind up, then updates the PWM to hold the target RPM.
 
 ## How to run
-1. Upload the `.ino` file from `firmware/` to the Arduino Uno.
+1. Upload the `.ino` file from `Firmware/` to the Arduino Uno.
 2. Install `pyserial` and `matplotlib` (`pip install pyserial matplotlib`).
-3. Set your COM port in `dashboard/pid_dashboard.py` and run the script.
+3. Set your COM port in `Dashboard/pid_dashboard.py` and run the script.

@@ -19,7 +19,7 @@ Video of the whole project in practice: https://www.youtube.com/watch?v=trNXbGE5
 ## How it works
 - The TCRT5000 triggers an interrupt on D2 every time a blade passes (2 ms debounce).
 - The Arduino keeps the last 4 pulse times to measure one full rotation and calculates RPM and smooths it with an EMA filter.
-- A PI loop runs every 50 ms with integral clamping so it doesn't wind up, then updates the PWM to hold the target RPM.
+- A PI loop (`Kp = 0.08`, `Ki = 0.35`, `Kd = 0.0`) runs every 50 ms with integral clamping (`255 / Ki`) to prevent windup, updating PWM to hold the target RPM. `Kd` is intentionally set to `0` to avoid amplifying quantization noise from the 4-blade optical disc.
 
 ## How to run
 1. Upload the `.ino` file from `Firmware/` to the Arduino Uno.
